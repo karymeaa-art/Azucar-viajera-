@@ -4,6 +4,7 @@ import DialogueInterface from './components/DialogueInterface.jsx'
 import GatheringMinigame from './components/GatheringMinigame.jsx'
 import KitchenInterface from './components/KitchenInterface.jsx'
 import MainMenu from './components/MainMenu.jsx'
+import PwaControls from './components/PwaControls.jsx'
 import QuestJournal from './components/QuestJournal.jsx'
 import ReturnToMenuButton from './components/ReturnToMenuButton.jsx'
 import ShopInterface from './components/ShopInterface.jsx'
@@ -351,6 +352,7 @@ function App() {
 
   return (
     <div className="game-app">
+      <PwaControls showControls={screen === 'menu'} />
       <Game
         ref={gameRef}
         mode="menu"

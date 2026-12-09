@@ -56,6 +56,95 @@ a:focus-visible {
   font: 11px/1.5 Georgia, serif;
 }
 
+.pwa-controls {
+  position: fixed;
+  z-index: 25;
+  right: max(12px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  display: grid;
+  justify-items: end;
+  gap: 8px;
+  width: min(360px, calc(100vw - 24px));
+  color: #594741;
+  font: 12px/1.5 'Segoe UI', Tahoma, sans-serif;
+}
+
+.pwa-card {
+  display: grid;
+  justify-items: end;
+  gap: 7px;
+  max-width: 100%;
+  padding: 9px;
+  border: 1px solid rgba(151, 123, 96, 0.3);
+  border-radius: 5px;
+  background: rgba(255, 250, 240, 0.96);
+  box-shadow: 0 4px 16px rgba(58, 45, 37, 0.16);
+}
+
+.pwa-message,
+.pwa-error {
+  margin: 0;
+  color: #705d53;
+}
+
+.pwa-message {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.pwa-action,
+.pwa-secondary {
+  min-height: 36px;
+  padding: 0 11px;
+  border: 1px solid #a96470;
+  border-radius: 3px;
+  background: #bd727e;
+  color: #fffaf0;
+  cursor: pointer;
+  font: 600 11px 'Segoe UI', Tahoma, sans-serif;
+}
+
+.pwa-secondary {
+  border-color: #c9ac92;
+  background: transparent;
+  color: #72564b;
+}
+
+.pwa-action:disabled,
+.pwa-secondary:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.pwa-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 7px;
+}
+
+.pwa-dismiss {
+  flex: 0 0 auto;
+  padding: 0 3px;
+  border: 0;
+  background: transparent;
+  color: #8c7a6e;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.pwa-error {
+  max-width: 100%;
+  padding: 8px 10px;
+  border: 1px solid rgba(171, 82, 77, 0.4);
+  border-radius: 3px;
+  background: rgba(255, 247, 231, 0.97);
+  color: #8c403e;
+}
+
 .world-return-control {
   position: absolute;
   z-index: 3;
